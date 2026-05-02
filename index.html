@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="main-container">
+    <div class="glass-card" id="loginBox">
+      <h1>🎯 Quiz Challenge App</h1>
+      <p>Enter Mobile Number to Continue</p>
+
+      <input type="text" id="mobileNumber" placeholder="Enter 10 Digit Mobile Number" maxlength="10">
+
+      <button onclick="loginUser()">Continue</button>
+    </div>
+    <div class="glass-card hidden" id="historyBox">
+      <h2>📜 Quiz History</h2>
+
+      <div id="historyList"></div>
+
+      <div class="btn-group">
+        <button onclick="startNewQuiz()">Start New Quiz</button>
+        <button onclick="logoutUser()">Change Number</button>
+      </div>
+    </div>
+    <div class="glass-card hidden" id="quizBox">
+      <h2>🧠 JavaScript Quiz</h2>
+
+      <div class="top-bar">
+        <p id="questionCount">Question 1 / 5</p>
+        <p id="timer">⏰ 20s</p>
+      </div>
+
+      <h3 id="questionText"></h3>
+
+      <div id="optionsBox"></div>
+
+      <button id="nextBtn" onclick="nextQuestion()">Next</button>
+    </div>
+    <div class="glass-card hidden" id="resultBox">
+      <h2>🏆 Quiz Result</h2>
+
+      <h1 id="finalScore"></h1>
+
+      <div class="btn-group">
+        <button onclick="startNewQuiz()">Play Again</button>
+        <button onclick="showHistory()">View History</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
